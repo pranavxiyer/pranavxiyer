@@ -1,4 +1,8 @@
-## Hi there 👋
+## pranav iyer
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin)](https://www.linkedin.com/in/pranavxiyer) 
+[![X](https://img.shields.io/badge/-%23000000?logo=x&logoColor=white)](https://x.com/pranavxiyer) 
+[![personal website](https://img.shields.io/badge/personal_website-grey?logo=internet-explorer)](https://pranavxiyer.com)
 
 <!--
 **pranavxiyer/pranavxiyer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
